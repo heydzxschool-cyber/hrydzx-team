@@ -1,0 +1,11 @@
+Flask
+requests
+httpx
+google
+google-cloud
+protobuf
+pycryptodome
+psutil
+PyJWT
+urllib3
+protobuf-decoder
